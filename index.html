@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almost That Word</title>
+    <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Start View -->
+        <div id="start-view" class="view">
+            <h1>Almost That Word</h1>
+            <p class="description">Guess the word from a clue. Wrong guesses reveal understanding.</p>
+            <button id="start-btn">Begin</button>
+        </div>
+
+        <!-- Game View -->
+        <div id="game-view" class="view hidden">
+            <div id="clue-display" class="clue"></div>
+            <input id="guess-input" type="text" placeholder="Your guess..." autocomplete="off">
+            <div class="feedback-container">
+                <div id="feedback-display" class="feedback"></div>
+                <div id="percentage-display" class="percentage"></div>
+            </div>
+            <div id="guess-history" class="history"></div>
+            <button id="give-up-btn">Give Up</button>
+        </div>
+
+        <!-- End View -->
+        <div id="end-view" class="view hidden">
+            <h2>The word was: <span id="reveal-word"></span></h2>
+            <p>You guessed <span id="guess-count"></span> times.</p>
+            <button id="play-again-btn">Play Again</button>
+        </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
